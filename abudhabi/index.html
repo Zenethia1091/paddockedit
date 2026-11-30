@@ -161,6 +161,20 @@ a.recap:hover{border-color:var(--gold);transform:translateY(-2px)}
 a.wcard{position:relative}
 a.wcard::after{content:"\2197";position:absolute;top:12px;right:14px;color:var(--gold);font-size:15px;font-weight:800}
 div.wcard{background:rgba(255,255,255,.015);border-color:rgba(255,255,255,.06);box-shadow:none}
+
+/* v62: recap-style lift on clickables; NEXT GUIDE back to red */
+a.wcard{transition:border-color .2s ease,transform .2s ease}
+a.wcard:hover{transform:translateY(-2px)}
+a.wcard.nextguide:hover{border-color:var(--red)}
+a.wcard.nextguide::after{color:var(--red)}
+.plink{transition:border-color .2s ease,transform .2s ease}
+.plink:hover{transform:translateY(-2px)}
+a.card{transition:border-color .2s ease,transform .2s ease}
+a.card:hover{transform:translateY(-2px)}
+.btn{transition:transform .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.cta{transition:transform .2s ease,background .2s ease}
+.cta:hover{transform:translateY(-2px)}
 </style>
 </head>
 <body>
@@ -288,7 +302,7 @@ div.wcard{background:rgba(255,255,255,.015);border-color:rgba(255,255,255,.06);b
 
 <section>
   <div class="wrap">
-    <a class="wcard" href="/qatar"><div class="num" data-en="NEXT GUIDE" data-zh="下一份指南">NEXT GUIDE</div><h4 data-en="Qatar GP — Nov 27–29" data-zh="卡塔尔大奖赛——11 月 27–29 日">Qatar GP — Nov 27–29</h4><p data-en="Lusail, 57 laps under the lights — the penultimate round of the 2026 season." data-zh="卢赛尔，57 圈灯光夜赛——2026 赛季倒数第二站。">Lusail, 57 laps under the lights — the penultimate round of the 2026 season.</p></a>
+    <a class="wcard nextguide" href="/qatar"><div class="num" data-en="NEXT GUIDE" data-zh="下一份指南">NEXT GUIDE</div><h4 data-en="Qatar GP — Nov 27–29" data-zh="卡塔尔大奖赛——11 月 27–29 日">Qatar GP — Nov 27–29</h4><p data-en="Lusail, 57 laps under the lights — the penultimate round of the 2026 season." data-zh="卢赛尔，57 圈灯光夜赛——2026 赛季倒数第二站。">Lusail, 57 laps under the lights — the penultimate round of the 2026 season.</p></a>
   </div>
 </section>
 
