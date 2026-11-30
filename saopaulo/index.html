@@ -153,6 +153,13 @@ footer{padding:28px 0 40px;color:var(--mut);font-size:13px;display:flex;justify-
 .dd-menu{display:none;position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);background:rgba(11,15,20,.97);border:1px solid var(--line);padding:8px 0;min-width:190px;z-index:60;flex-direction:column}
 .dd.open .dd-menu{display:flex}
 .dd-menu a{padding:7px 18px;white-space:nowrap}
+
+/* race recap (v58) */
+.recapband{padding:28px 0 2px}
+.recap{border:1px solid var(--gold);border-radius:14px;background:var(--panel);padding:20px 22px}
+.recap .rk{color:var(--gold);font-weight:700;letter-spacing:.22em;font-size:11.5px;text-transform:uppercase}
+.recap .rw{font-size:19px;font-weight:800;margin:9px 0 5px;line-height:1.4}
+.recap .rp{color:var(--mut);font-size:14.5px;line-height:1.55}
 </style>
 </head>
 <body>
@@ -194,6 +201,16 @@ footer{padding:28px 0 40px;color:var(--mut);font-size:13px;display:flex;justify-
   </div>
 </div>
 
+
+<div class="recapband">
+  <div class="wrap">
+    <div class="recap">
+      <div class="rk" data-en="Race Recap · TL;DR" data-zh="赛后 Recap · TL;DR">Race Recap · TL;DR</div>
+      <p class="rw" data-en="Winner: Lando Norris (McLaren) — from pole in a wet-weather thriller, by 14.6s." data-zh="冠军：Lando Norris（McLaren）——雨战杆位夺冠，赢 14.6 秒。">Winner: Lando Norris (McLaren) — from pole in a wet-weather thriller, by 14.6s.</p>
+      <p class="rp" data-en="Podium: 1 Norris · 2 Verstappen · 3 Hadjar — Verstappen stormed from P21 to P2 in the rain, Hadjar made it a Red Bull double podium, and Mercedes clinched the constructors' championship." data-zh="领奖台：1 Norris · 2 Verstappen · 3 Hadjar —— 潘子雨中从 P21 一路杀到 P2，Hadjar 第三让红牛双车登台，Mercedes 在这站锁定车队总冠军。">Podium: 1 Norris · 2 Verstappen · 3 Hadjar — Verstappen stormed from P21 to P2 in the rain, Hadjar made it a Red Bull double podium, and Mercedes clinched the constructors' championship.</p>
+    </div>
+  </div>
+</div>
 
 <section id="guide">
   <div class="wrap">
