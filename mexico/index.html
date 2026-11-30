@@ -164,6 +164,14 @@ footer{padding:28px 0 40px;color:var(--mut);font-size:13px;display:flex;justify-
 .recap .rlink{margin-top:11px}
 .recap .rlink a{color:var(--red);font-weight:700;font-size:14px;text-decoration:none}
 .recap .rlink a:hover{text-decoration:underline}
+
+/* v60: clickable vs static cards */
+a.recap{display:block;text-decoration:none;color:inherit;cursor:pointer;transition:border-color .2s ease,transform .2s ease}
+a.recap:hover{border-color:var(--gold);transform:translateY(-2px)}
+.recap .rlink{color:var(--red);font-weight:700;font-size:14px}
+a.wcard{position:relative}
+a.wcard::after{content:"\2197";position:absolute;top:12px;right:14px;color:var(--red);font-size:15px;font-weight:800}
+div.wcard{background:rgba(255,255,255,.015);border-color:rgba(255,255,255,.06);box-shadow:none}
 </style>
 </head>
 <body>
@@ -207,12 +215,12 @@ footer{padding:28px 0 40px;color:var(--mut);font-size:13px;display:flex;justify-
 
 <div class="recapband">
   <div class="wrap">
-    <div class="recap">
+    <a class="recap" href="https://www.formula1.com/en/latest/article/antonelli-crowned-youngest-ever-f1-champion-as-verstappen-wins-eventful-mexico-city-grand-prix.xpMMeef0KmRURs9IDs3LH" target="_blank" rel="noopener">
       <div class="rk" data-en="Race Recap · TL;DR" data-zh="赛后 Recap · TL;DR">Race Recap · TL;DR</div>
       <p class="rw" data-en="Winner: Max Verstappen (Red Bull) — from P5, holding off Hamilton by just 0.8s." data-zh="冠军：Max Verstappen（Red Bull）——P5 发车，顶住 Hamilton 只赢 0.8 秒。">Winner: Max Verstappen (Red Bull) — from P5, holding off Hamilton by just 0.8s.</p>
       <p class="rp" data-en="Podium: 1 Verstappen · 2 Hamilton · 3 Antonelli — Antonelli's P3 sealed the 2026 drivers' title — at 20, the youngest champion in F1 history, and Italy's first since Ascari in 1953." data-zh="领奖台：1 Verstappen · 2 Hamilton · 3 Antonelli —— Antonelli 第三名锁定 2026 车手总冠军——20 岁，史上最年轻总冠军，意大利自 1953 年 Ascari 以来的第一位。">Podium: 1 Verstappen · 2 Hamilton · 3 Antonelli — Antonelli's P3 sealed the 2026 drivers' title — at 20, the youngest champion in F1 history, and Italy's first since Ascari in 1953.</p>
-      <p class="rlink"><a href="https://www.formula1.com/en/latest/article/antonelli-crowned-youngest-ever-f1-champion-as-verstappen-wins-eventful-mexico-city-grand-prix.xpMMeef0KmRURs9IDs3LH" target="_blank" rel="noopener"><span data-en="Official race report · Formula1.com" data-zh="官方战报 · F1 官网">Official race report · Formula1.com</span> →</a></p>
-    </div>
+      <p class="rlink"><span data-en="Official race report · Formula1.com" data-zh="官方战报 · F1 官网">Official race report · Formula1.com</span> →</p>
+    </a>
   </div>
 </div>
 

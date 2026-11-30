@@ -153,6 +153,14 @@ footer{padding:28px 0 40px;color:var(--mut);font-size:13px;display:flex;justify-
 .dd-menu{display:none;position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);background:rgba(11,15,20,.97);border:1px solid var(--line);padding:8px 0;min-width:190px;z-index:60;flex-direction:column}
 .dd.open .dd-menu{display:flex}
 .dd-menu a{padding:7px 18px;white-space:nowrap}
+
+/* v60: clickable vs static cards */
+a.recap{display:block;text-decoration:none;color:inherit;cursor:pointer;transition:border-color .2s ease,transform .2s ease}
+a.recap:hover{border-color:var(--gold);transform:translateY(-2px)}
+.recap .rlink{color:var(--red);font-weight:700;font-size:14px}
+a.wcard{position:relative}
+a.wcard::after{content:"\2197";position:absolute;top:12px;right:14px;color:var(--red);font-size:15px;font-weight:800}
+div.wcard{background:rgba(255,255,255,.015);border-color:rgba(255,255,255,.06);box-shadow:none}
 </style>
 </head>
 <body>

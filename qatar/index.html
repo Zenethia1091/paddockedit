@@ -164,6 +164,14 @@ footer{padding:28px 0 40px;color:var(--mut);font-size:13px;display:flex;justify-
 .recap .rlink{margin-top:11px}
 .recap .rlink a{color:var(--red);font-weight:700;font-size:14px;text-decoration:none}
 .recap .rlink a:hover{text-decoration:underline}
+
+/* v60: clickable vs static cards */
+a.recap{display:block;text-decoration:none;color:inherit;cursor:pointer;transition:border-color .2s ease,transform .2s ease}
+a.recap:hover{border-color:var(--gold);transform:translateY(-2px)}
+.recap .rlink{color:var(--red);font-weight:700;font-size:14px}
+a.wcard{position:relative}
+a.wcard::after{content:"\2197";position:absolute;top:12px;right:14px;color:var(--red);font-size:15px;font-weight:800}
+div.wcard{background:rgba(255,255,255,.015);border-color:rgba(255,255,255,.06);box-shadow:none}
 </style>
 </head>
 <body>
@@ -207,12 +215,12 @@ footer{padding:28px 0 40px;color:var(--mut);font-size:13px;display:flex;justify-
 
 <div class="recapband">
   <div class="wrap">
-    <div class="recap">
+    <a class="recap" href="https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT" target="_blank" rel="noopener">
       <div class="rk" data-en="Race Recap · TL;DR" data-zh="赛后 Recap · TL;DR">Race Recap · TL;DR</div>
       <p class="rw" data-en="Winner: Kimi Antonelli (Mercedes) — by 31.5s, his 10th win of the season and his most dominant yet." data-zh="冠军：Kimi Antonelli（Mercedes）——赢 31.5 秒，赛季第 10 胜，也是他本赛季最具统治力的一胜。">Winner: Kimi Antonelli (Mercedes) — by 31.5s, his 10th win of the season and his most dominant yet.</p>
       <p class="rp" data-en="Podium: 1 Antonelli · 2 Russell · 3 Piastri — Russell led from pole until debris lodged under his car and wrecked his floor; Verstappen's P4 confirmed him as championship runner-up." data-zh="领奖台：1 Antonelli · 2 Russell · 3 Piastri —— Russell 杆位领跑全场，却被卡在车底的 debris 毁了底板；潘子第四，正式锁定年度亚军。">Podium: 1 Antonelli · 2 Russell · 3 Piastri — Russell led from pole until debris lodged under his car and wrecked his floor; Verstappen's P4 confirmed him as championship runner-up.</p>
-      <p class="rlink"><a href="https://www.formula1.com/en/latest/article/antonelli-wins-qatar-grand-prix-as-car-damage-denies-mercedes-team-mate-russell-a-shot-at-victory.61oCN0LccWDDdxuxJJo8nT" target="_blank" rel="noopener"><span data-en="Official race report · Formula1.com" data-zh="官方战报 · F1 官网">Official race report · Formula1.com</span> →</a></p>
-    </div>
+      <p class="rlink"><span data-en="Official race report · Formula1.com" data-zh="官方战报 · F1 官网">Official race report · Formula1.com</span> →</p>
+    </a>
   </div>
 </div>
 
