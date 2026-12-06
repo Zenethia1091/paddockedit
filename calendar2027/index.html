@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>2027 Formula 1 Calendar — ThePaddockEdit</title>
+<meta name="description" content="Abu Dhabi Grand Prix 2026 race-week guide: the season finale at Yas Marina — every session with Beijing times, tickets and practical tips, in English and Chinese.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://paddockedit.com/abudhabi">
+<meta property="og:title" content="Abu Dhabi Grand Prix Race Week Guide — ThePaddockEdit">
+<meta property="og:description" content="Bilingual F1 race-week guides and fan stories, in English and Chinese. Abu Dhabi GP, Dec 4–6 — the season finale at Yas Marina.">
+<meta property="og:image" content="https://paddockedit.com/og-image.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="ThePaddockEdit — F1 Race Week Guides">
+<meta name="twitter:description" content="Bilingual F1 race-week guides and fan stories, in English and Chinese. Abu Dhabi GP, Dec 4–6 — the season finale at Yas Marina.">
+<meta name="twitter:image" content="https://paddockedit.com/og-image.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,600;0,6..96,800;1,6..96,500&family=Hanken+Grotesk:ital,wght@0,400;0,500;0,700;1,400&family=Noto+Serif+SC:wght@600;900&family=Noto+Sans+SC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0B0F14; --panel:#111820; --panel2:#151D27; --line:#26313E;
+  --ink:#EDEAE2; --mut:#9AA7B4; --red:#E10600; --gold:#C9A86A;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:"Hanken Grotesk","Noto Sans SC",sans-serif;line-height:1.55}
+html[lang="zh"] body{font-family:"Hanken Grotesk","Noto Sans SC",sans-serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+.serif{font-family:"Bodoni Moda","Noto Serif SC",serif}
+html[lang="zh"] .serif{font-family:"Noto Serif SC","Bodoni Moda",serif}
+/* top bar */
+header{position:sticky;top:0;z-index:50;background:rgba(11,15,20,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 0}
+.logo{font-weight:800;letter-spacing:.14em;font-size:15px}
+.logo span{color:var(--red)}
+nav{display:flex;gap:20px;font-size:13.5px;letter-spacing:.04em}
+nav a{color:var(--mut)} nav a:hover{color:var(--ink)}
+.lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
+.lang button{background:transparent;border:0;color:var(--mut);font:inherit;font-size:12.5px;padding:5px 12px;cursor:pointer}
+.lang button.on{background:var(--red);color:#fff;font-weight:700}
+.burger{display:none}
+@media(max-width:760px){
+.burger{display:inline-flex;align-items:center;justify-content:center;background:none;border:1px solid var(--line);border-radius:10px;color:var(--ink);font-size:18px;line-height:1;padding:7px 12px;cursor:pointer}
+nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:rgba(11,15,20,.98);border-bottom:1px solid var(--line);padding:8px 5vw 14px;z-index:55}
+header.open nav{display:flex}
+nav>a,nav .dd{padding:11px 0;border-bottom:1px dashed var(--line);font-size:15px}
+nav .dd-menu{position:static;transform:none;border:0;background:none;padding:4px 0 2px 14px;min-width:0}
+nav .dd-menu a{padding:8px 0}
+}
+/* hero */
+.hero{padding:64px 0 46px;border-bottom:1px solid var(--line);background:radial-gradient(900px 420px at 85% -10%,rgba(225,6,0,.16),transparent 60%)}
+.kicker{color:var(--red);font-weight:700;letter-spacing:.22em;font-size:12.5px;text-transform:uppercase}
+.hero h1{font-size:clamp(42px,7.2vw,84px);line-height:1.02;font-weight:800;margin:14px 0 10px}
+.hero h1 em{font-style:italic;color:var(--gold)}
+.hero .sub{color:var(--mut);font-size:clamp(16px,2.4vw,20px);max-width:640px}
+.cta{display:inline-flex;align-items:center;gap:10px;margin-top:26px;background:var(--red);color:#fff;font-weight:700;padding:13px 24px;border-radius:999px;font-size:15px}
+.cta:hover{background:#b00500}
+.hero .meta{margin-top:16px;color:var(--mut);font-size:13.5px}
+/* sections */
+section{padding:56px 0;border-bottom:1px solid var(--line)}
+.sec-head{display:flex;align-items:baseline;gap:16px;margin-bottom:26px}
+.sec-head h2{font-size:clamp(30px,4.6vw,46px);font-weight:800}
+.sec-head .no{color:var(--red);font-weight:700;letter-spacing:.2em;font-size:13px}
+.lede{color:var(--mut);max-width:720px;font-size:16.5px}
+.lede strong{color:var(--ink)}
+/* about */
+.about-grid{display:grid;grid-template-columns:300px 1fr;gap:34px;align-items:start}
+@media(max-width:760px){.about-grid{grid-template-columns:1fr}}
+.about-grid img{width:min(300px,100%);aspect-ratio:1/1;object-fit:cover;object-position:50% 50%;border-radius:50%;display:block;margin:0 auto;-webkit-mask-image:radial-gradient(circle,#000 58%,rgba(0,0,0,.55) 66%,transparent 72%);mask-image:radial-gradient(circle,#000 58%,rgba(0,0,0,.55) 66%,transparent 72%)}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:24px}
+@media(max-width:760px){.facts{grid-template-columns:1fr}}
+.fact{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px}
+.fact .k{color:var(--red);font-size:12px;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+.fact .v{margin-top:6px;font-size:16px}
+.photocap{text-align:center;color:var(--mut);font-size:14.5px;margin-top:18px}
+.photocap b{color:var(--ink)}
+.plink{border:1px solid var(--line);background:var(--panel2);border-radius:999px;padding:7px 14px;font-size:13.5px;font-weight:700;display:inline-block}
+.plink:hover{border-color:var(--gold)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px}
+@media(max-width:760px){.stats{grid-template-columns:repeat(2,1fr)}}
+.stat{background:var(--panel2);border:1px solid var(--line);border-radius:12px;padding:18px 16px;text-align:center}
+.stat .n{font-size:30px;font-weight:800}
+.stat .n i{color:var(--red);font-style:normal}
+.stat .l{color:var(--mut);font-size:13px;margin-top:4px}
+.note{color:var(--mut);font-size:13px;margin-top:14px}
+/* guide */
+.day{margin-top:30px}
+.day h3{font-size:22px;margin-bottom:4px}
+.day h3 span{color:var(--red)}
+.day .dsub{color:var(--mut);font-size:13.5px;margin-bottom:12px}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+th,td{padding:10px 14px;text-align:left;font-size:14.5px;border-bottom:1px solid var(--line);vertical-align:top}
+th{color:var(--mut);font-size:12px;letter-spacing:.14em;text-transform:uppercase;background:var(--panel2)}
+tr:last-child td{border-bottom:0}
+tr.f1 td{font-weight:700}
+tr.f1 .tm{color:var(--red)}
+.tm{white-space:nowrap;font-variant-numeric:tabular-nums}
+.bj{color:var(--mut);white-space:nowrap;font-variant-numeric:tabular-nums}
+.cards{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:18px}
+@media(max-width:760px){.cards{grid-template-columns:1fr}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px}
+.card h4{font-size:18.5px;margin-bottom:6px}
+.card h4 .tag{font-size:11px;background:var(--red);color:#fff;border-radius:6px;padding:2px 8px;vertical-align:3px;margin-left:8px;letter-spacing:.06em}
+.card h4 .tag.soft{background:var(--panel2);color:var(--gold);border:1px solid var(--gold)}
+.card p{color:var(--mut);font-size:14.5px}
+.card .row{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.chip{border:1px solid var(--line);border-radius:999px;padding:4px 11px;font-size:12.5px;color:var(--ink);background:var(--panel2)}
+.chip b{color:var(--gold);font-weight:700}
+.card .more{display:inline-block;margin-top:12px;color:var(--red);font-weight:700;font-size:14px}
+a.card{display:block}
+a.card:hover{border-color:var(--gold)}
+.practical{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:18px}
+@media(max-width:760px){.practical{grid-template-columns:1fr}}
+.practical .card p{margin-top:4px}
+.src{color:var(--mut);font-size:12.5px;margin-top:22px}
+/* watch */
+.watch-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+@media(max-width:900px){.watch-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.watch-grid{grid-template-columns:1fr}}
+.wcard{background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:20px;display:block}
+a.wcard:hover{border-color:var(--gold)}
+.wcard .num{color:var(--red);font-weight:800;font-size:13px;letter-spacing:.16em}
+.wcard h4{font-size:18px;margin:8px 0 6px;line-height:1.35}
+.wcard p{color:var(--mut);font-size:14px}
+.wcard .views{margin-top:12px;font-weight:800;font-size:15px}
+.wcard .views span{color:var(--mut);font-weight:500;font-size:12.5px}
+/* collection */
+.coll{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:900px){.coll{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.coll{grid-template-columns:1fr}}
+.cell{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:18px;min-height:118px}
+.cell .num{color:var(--mut);font-size:12.5px;letter-spacing:.18em}
+.cell h4{font-size:17.5px;margin:6px 0 4px}
+.cell p{color:var(--mut);font-size:13.5px}
+.cell.und{border-style:dashed;color:var(--mut)}
+.cell.und h4{color:var(--mut)}
+/* places */
+.places{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media(max-width:760px){.places{grid-template-columns:1fr}}
+.places h4{color:var(--red);font-size:15px;letter-spacing:.14em;margin-bottom:10px}
+.places li{list-style:none;padding:7px 0;border-bottom:1px dashed var(--line);font-size:15px}
+.places li span{color:var(--mut);font-size:13px;margin-left:6px}
+.places li.next{color:var(--gold);font-weight:700}
+/* contact */
+.radio{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:30px;text-align:center}
+.radio .q{font-size:clamp(24px,4vw,36px);font-weight:800}
+.radio p{color:var(--mut);margin-top:8px}
+.radio .btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:20px}
+.btn{border:1px solid var(--line);border-radius:999px;padding:11px 22px;font-weight:700;font-size:14.5px;background:var(--panel2)}
+.btn.primary{background:var(--red);border-color:var(--red);color:#fff}
+footer{padding:28px 0 40px;color:var(--mut);font-size:13px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* guides dropdown */
+.dd{position:relative}
+.dd-btn{background:none;border:0;padding:0;font:inherit;letter-spacing:inherit;color:var(--mut);cursor:pointer}
+.dd-btn:hover{color:var(--ink)}
+.dd-menu{display:none;position:absolute;top:calc(100% + 10px);left:50%;transform:translateX(-50%);background:rgba(11,15,20,.97);border:1px solid var(--line);padding:8px 0;min-width:190px;z-index:60;flex-direction:column}
+.dd.open .dd-menu{display:flex}
+.dd-menu a{padding:7px 18px;white-space:nowrap}
+
+/* race recap (v58) */
+.recapband{padding:28px 0 2px}
+.recap{border:1px solid var(--gold);border-radius:14px;background:var(--panel);padding:20px 22px}
+.recap .rk{color:var(--gold);font-weight:700;letter-spacing:.22em;font-size:11.5px;text-transform:uppercase}
+.recap .rw{font-size:19px;font-weight:800;margin:9px 0 5px;line-height:1.4}
+.recap .rp{color:var(--mut);font-size:14.5px;line-height:1.55}
+.recap .rlink{margin-top:11px}
+
+/* v60: clickable vs static cards */
+a.recap{display:block;text-decoration:none;color:inherit;cursor:pointer;transition:border-color .2s ease,transform .2s ease}
+a.recap:hover{border-color:var(--gold);transform:translateY(-2px)}
+.recap .rlink{color:var(--gold);font-weight:700;font-size:14px}
+a.wcard{position:relative}
+a.wcard::after{content:"\2197";position:absolute;top:12px;right:14px;color:var(--gold);font-size:15px;font-weight:800}
+div.wcard{background:rgba(255,255,255,.015);border-color:rgba(255,255,255,.06);box-shadow:none}
+
+/* v62: recap-style lift on clickables; NEXT GUIDE back to red */
+a.wcard{transition:border-color .2s ease,transform .2s ease}
+a.wcard:hover{transform:translateY(-2px)}
+a.wcard.nextguide:hover{border-color:var(--red)}
+a.wcard.nextguide::after{color:var(--red)}
+.plink{transition:border-color .2s ease,transform .2s ease}
+.plink:hover{transform:translateY(-2px)}
+a.card{transition:border-color .2s ease,transform .2s ease}
+a.card:hover{transform:translateY(-2px)}
+.btn{transition:transform .2s ease}
+.btn:hover{transform:translateY(-2px)}
+.cta{transition:transform .2s ease,background .2s ease}
+.cta:hover{transform:translateY(-2px)}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="/">THE<span>PADDOCK</span>EDIT</a>
+    <nav>
+      <a href="/#about" data-en="About" data-zh="关于">About</a>
+      <div class="dd">
+        <button class="dd-btn" type="button" aria-haspopup="true" aria-expanded="false" onclick="toggleDD(event)"><span data-en="Guides" data-zh="指南">Guides</span> ▾</button>
+        <div class="dd-menu">
+          <a href="/mexico" data-en="Mexico City Guide" data-zh="墨西哥城指南">Mexico City Guide</a>
+          <a href="/saopaulo" data-en="São Paulo Guide" data-zh="圣保罗指南">São Paulo Guide</a>
+          <a href="/lasvegas" data-en="Las Vegas Guide" data-zh="拉斯维加斯指南">Las Vegas Guide</a>
+          <a href="/qatar" data-en="Qatar Guide" data-zh="卡塔尔指南">Qatar Guide</a>
+          <a href="/abudhabi" data-en="Abu Dhabi Guide" data-zh="阿布扎比指南">Abu Dhabi Guide</a>
+        </div>
+      </div>
+      <a href="/#watch" data-en="The Edit" data-zh="精选">The Edit</a>
+      <a href="/#collection" data-en="Series" data-zh="系列">Series</a>
+      <a href="/#places" data-en="GP Log" data-zh="履历">GP Log</a>
+      <a href="/#contact" data-en="Contact" data-zh="联系">Contact</a>
+    </nav>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" onclick="toggleMenu(event)">☰</button>
+    <div class="lang">
+      <button id="btn-en" class="on" onclick="setLang('en')">EN</button>
+      <button id="btn-zh" onclick="setLang('zh')">中文</button>
+    </div>
+  </div>
+</header>
+
+<div class="hero" id="top">
+  <div class="wrap">
+    <div class="kicker" data-en="Formula 1 · 2027 Season · 24 Rounds" data-zh="Formula 1 · 2027 赛季 · 24 站">Formula 1 · 2027 Season · 24 Rounds</div>
+    <h1 class="serif" data-en="The 2027 Calendar" data-zh="2027 赛历">The 2027 Calendar</h1>
+    <p class="sub" data-en="The official 2027 Formula 1 calendar — 24 rounds and 10 Sprint weekends, announced by F1 and the FIA. Shanghai (Apr 16–18) is the home race, highlighted below." data-zh="2027 赛季官方赛历——24 站、10 个冲刺周末，F1 与 FIA 官方发布。上海站（4 月 16–18 日）是主场，已在下方标金。">The official 2027 Formula 1 calendar — 24 rounds and 10 Sprint weekends, announced by F1 and the FIA. Shanghai (Apr 16–18) is the home race, highlighted below.</p>
+    <div class="meta" data-en="By Krystal · ThePaddockEdit — F1 travel guides &amp; fan stories in English and Chinese" data-zh="作者：Krystal · ThePaddockEdit——中英双语的 F1 旅行攻略与车迷故事">By Krystal · ThePaddockEdit — F1 travel guides &amp; fan stories in English and Chinese</div>
+  </div>
+</div>
+
+<section id="calendar">
+  <div class="wrap">
+    <div class="sec-head"><span class="no">01</span><h2 class="serif" data-en="All 24 Rounds" data-zh="全部 24 站">All 24 Rounds</h2></div>
+    <div class="places">
+      <div><h4>MAR – JUN</h4><ul>
+        <li>R1 · Bahrain GP <span data-en="Sakhir · Mar 12–14 · Sprint" data-zh="萨基尔 · 3月12–14日 · 冲刺赛">Sakhir · Mar 12–14 · Sprint</span></li>
+        <li>R2 · Saudi Arabian GP <span data-en="Jeddah · Mar 19–21" data-zh="吉达 · 3月19–21日">Jeddah · Mar 19–21</span></li>
+        <li>R3 · Australian GP <span data-en="Melbourne · Apr 2–4 · Sprint" data-zh="墨尔本 · 4月2–4日 · 冲刺赛">Melbourne · Apr 2–4 · Sprint</span></li>
+        <li>R4 · Japanese GP <span data-en="Suzuka · Apr 9–11 · Sprint" data-zh="铃鹿 · 4月9–11日 · 冲刺赛">Suzuka · Apr 9–11 · Sprint</span></li>
+        <li class="next">R5 · Chinese GP <span data-en="Shanghai · Apr 16–18" data-zh="上海 · 4月16–18日">Shanghai · Apr 16–18</span></li>
+        <li>R6 · Miami GP <span data-en="Miami · Apr 30–May 2" data-zh="迈阿密 · 4月30日–5月2日">Miami · Apr 30–May 2</span></li>
+        <li>R7 · Canadian GP <span data-en="Montréal · May 21–23 · Sprint" data-zh="蒙特利尔 · 5月21–23日 · 冲刺赛">Montréal · May 21–23 · Sprint</span></li>
+        <li>R8 · Monaco GP <span data-en="Monte Carlo · Jun 4–6 · Sprint" data-zh="蒙特卡洛 · 6月4–6日 · 冲刺赛">Monte Carlo · Jun 4–6 · Sprint</span></li>
+      </ul></div>
+      <div><h4>JUN – SEP</h4><ul>
+        <li>R9 · Portuguese GP <span data-en="Portimão · Jun 18–20" data-zh="波尔蒂芒 · 6月18–20日">Portimão · Jun 18–20</span></li>
+        <li>R10 · British GP <span data-en="Silverstone · Jul 2–4 · Sprint" data-zh="银石 · 7月2–4日 · 冲刺赛">Silverstone · Jul 2–4 · Sprint</span></li>
+        <li>R11 · Austrian GP <span data-en="Spielberg · Jul 9–11" data-zh="斯皮尔伯格 · 7月9–11日">Spielberg · Jul 9–11</span></li>
+        <li>R12 · Belgian GP <span data-en="Spa · Jul 23–25" data-zh="斯帕 · 7月23–25日">Spa · Jul 23–25</span></li>
+        <li>R13 · Hungarian GP <span data-en="Budapest · Jul 30–Aug 1" data-zh="布达佩斯 · 7月30日–8月1日">Budapest · Jul 30–Aug 1</span></li>
+        <li>R14 · Italian GP <span data-en="Monza · Sep 3–5 · Sprint" data-zh="蒙扎 · 9月3–5日 · 冲刺赛">Monza · Sep 3–5 · Sprint</span></li>
+        <li>R15 · Spanish GP <span data-en="Barcelona · Sep 10–12" data-zh="巴塞罗那 · 9月10–12日">Barcelona · Sep 10–12</span></li>
+        <li>R16 · Azerbaijan GP <span data-en="Baku · Sep 24–26" data-zh="巴库 · 9月24–26日">Baku · Sep 24–26</span></li>
+      </ul></div>
+      <div><h4>OCT – DEC</h4><ul>
+        <li>R17 · Turkish GP <span data-en="Istanbul · Oct 1–3 *" data-zh="伊斯坦布尔 · 10月1–3日 *">Istanbul · Oct 1–3 *</span></li>
+        <li>R18 · Singapore GP <span data-en="Singapore · Oct 8–10" data-zh="新加坡 · 10月8–10日">Singapore · Oct 8–10</span></li>
+        <li>R19 · United States GP <span data-en="Austin · Oct 22–24" data-zh="奥斯汀 · 10月22–24日">Austin · Oct 22–24</span></li>
+        <li>R20 · Mexican GP <span data-en="Mexico City · Oct 29–31" data-zh="墨西哥城 · 10月29–31日">Mexico City · Oct 29–31</span></li>
+        <li>R21 · Brazilian GP <span data-en="São Paulo · Nov 5–7 · Sprint" data-zh="圣保罗 · 11月5–7日 · 冲刺赛">São Paulo · Nov 5–7 · Sprint</span></li>
+        <li>R22 · Las Vegas GP <span data-en="Las Vegas · Nov 18–20" data-zh="拉斯维加斯 · 11月18–20日">Las Vegas · Nov 18–20</span></li>
+        <li>R23 · Qatar GP <span data-en="Lusail · Dec 3–5 · Sprint" data-zh="卢赛尔 · 12月3–5日 · 冲刺赛">Lusail · Dec 3–5 · Sprint</span></li>
+        <li>R24 · Abu Dhabi GP <span data-en="Yas Marina · Dec 10–12 · Sprint" data-zh="亚斯码头 · 12月10–12日 · 冲刺赛">Yas Marina · Dec 10–12 · Sprint</span></li>
+      </ul></div>
+    </div>
+    <p style="color:var(--mut);font-size:13px;margin-top:14px" data-en="* Türkiye is subject to FIA circuit homologation. Las Vegas dates follow formula1.com (Nov 18–20)." data-zh="* 土耳其站待 FIA 赛道认证；拉斯维加斯日期以 formula1.com 为准（11 月 18–20 日）。">* Türkiye is subject to FIA circuit homologation. Las Vegas dates follow formula1.com (Nov 18–20).</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="radio">
+      <div class="q serif" data-en="“Your race weekend, in English and Chinese.”" data-zh="“你的比赛周，中英双语。”">“Your race weekend, in English and Chinese.”</div>
+      <p data-en="For collaborations, hosted race-week invitations — or just to talk F1 travel." data-zh="品牌合作、比赛周邀请——或者只是聊聊 F1 旅行。">For collaborations, hosted race-week invitations — or just to talk F1 travel.</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:krystalzhang3@gmail.com">krystalzhang3@gmail.com</a>
+        <a class="btn" href="https://www.instagram.com/krysta1.f1" target="_blank" rel="noopener">Instagram @krysta1.f1</a>
+        <a class="btn" href="https://v.douyin.com/_iC8epZGj7I/" target="_blank" rel="noopener"><span data-en="Douyin · ThePaddockEdit" data-zh="抖音 · ThePaddockEdit">Douyin · ThePaddockEdit</span></a>
+      </div>
+    </div>
+    <footer>
+      <div>© 2026 KRYSTAL — THEPADDOCKEDIT</div>
+    </footer>
+  </div>
+</section><script>
+function setLang(l){
+  document.documentElement.lang = (l==='zh' ? 'zh' : 'en');
+  document.querySelectorAll('[data-en]').forEach(function(el){
+    var v = el.getAttribute(l==='zh' ? 'data-zh' : 'data-en');
+    if(v !== null){ el.innerHTML = v; }
+  });
+  document.getElementById('btn-en').classList.toggle('on', l==='en');
+  document.getElementById('btn-zh').classList.toggle('on', l==='zh');
+  try{ localStorage.setItem('tpe-lang', l); }catch(e){}
+}
+(function(){
+  var saved = 'en';
+  try{ saved = localStorage.getItem('tpe-lang') || 'en'; }catch(e){}
+  if(saved === 'zh'){ setLang('zh'); }
+})();
+function toggleDD(e){
+  e.stopPropagation();
+  var dd = e.currentTarget.parentElement;
+  var open = dd.classList.toggle('open');
+  e.currentTarget.setAttribute('aria-expanded', open ? 'true' : 'false');
+}
+function toggleMenu(e){
+  e.stopPropagation();
+  var h = document.querySelector('header');
+  var open = h.classList.toggle('open');
+  document.querySelector('.burger').setAttribute('aria-expanded', open ? 'true' : 'false');
+}
+document.querySelectorAll('nav a').forEach(function(a){
+  a.addEventListener('click', function(){
+    document.querySelector('header').classList.remove('open');
+  });
+});
+document.addEventListener('click', function(){
+  document.querySelector('header').classList.remove('open');
+  var b = document.querySelector('.burger');
+  if(b) b.setAttribute('aria-expanded','false');
+
+  document.querySelectorAll('.dd.open').forEach(function(dd){
+    dd.classList.remove('open');
+    dd.querySelector('.dd-btn').setAttribute('aria-expanded','false');
+  });
+});
+</script>
+</body>
+</html>
