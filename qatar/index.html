@@ -42,7 +42,15 @@ nav a{color:var(--mut)} nav a:hover{color:var(--ink)}
 .lang{display:flex;border:1px solid var(--line);border-radius:999px;overflow:hidden}
 .lang button{background:transparent;border:0;color:var(--mut);font:inherit;font-size:12.5px;padding:5px 12px;cursor:pointer}
 .lang button.on{background:var(--red);color:#fff;font-weight:700}
-@media(max-width:760px){nav{display:none}}
+.burger{display:none}
+@media(max-width:760px){
+.burger{display:inline-flex;align-items:center;justify-content:center;background:none;border:1px solid var(--line);border-radius:10px;color:var(--ink);font-size:18px;line-height:1;padding:7px 12px;cursor:pointer}
+nav{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:rgba(11,15,20,.98);border-bottom:1px solid var(--line);padding:8px 5vw 14px;z-index:55}
+header.open nav{display:flex}
+nav>a,nav .dd{padding:11px 0;border-bottom:1px dashed var(--line);font-size:15px}
+nav .dd-menu{position:static;transform:none;border:0;background:none;padding:4px 0 2px 14px;min-width:0}
+nav .dd-menu a{padding:8px 0}
+}
 /* hero */
 .hero{padding:64px 0 46px;border-bottom:1px solid var(--line);background:radial-gradient(900px 420px at 85% -10%,rgba(225,6,0,.16),transparent 60%)}
 .kicker{color:var(--red);font-weight:700;letter-spacing:.22em;font-size:12.5px;text-transform:uppercase}
@@ -209,6 +217,7 @@ a.card:hover{transform:translateY(-2px)}
       <a href="/#places" data-en="GP Log" data-zh="履历">GP Log</a>
       <a href="/#contact" data-en="Contact" data-zh="联系">Contact</a>
     </nav>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false" onclick="toggleMenu(event)">☰</button>
     <div class="lang">
       <button id="btn-en" class="on" onclick="setLang('en')">EN</button>
       <button id="btn-zh" onclick="setLang('zh')">中文</button>
@@ -365,7 +374,22 @@ function toggleDD(e){
   var open = dd.classList.toggle('open');
   e.currentTarget.setAttribute('aria-expanded', open ? 'true' : 'false');
 }
+function toggleMenu(e){
+  e.stopPropagation();
+  var h = document.querySelector('header');
+  var open = h.classList.toggle('open');
+  document.querySelector('.burger').setAttribute('aria-expanded', open ? 'true' : 'false');
+}
+document.querySelectorAll('nav a').forEach(function(a){
+  a.addEventListener('click', function(){
+    document.querySelector('header').classList.remove('open');
+  });
+});
 document.addEventListener('click', function(){
+  document.querySelector('header').classList.remove('open');
+  var b = document.querySelector('.burger');
+  if(b) b.setAttribute('aria-expanded','false');
+
   document.querySelectorAll('.dd.open').forEach(function(dd){
     dd.classList.remove('open');
     dd.querySelector('.dd-btn').setAttribute('aria-expanded','false');
